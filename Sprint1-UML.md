@@ -1,1 +1,2 @@
 ![image](https://github.com/Aidan-Meshberg/CS3300-solo/assets/113375912/345d2fb7-b11f-45a5-a00e-5c00f15d4606)
+Link [here](https://lucid.app/lucidchart/15442d8f-9718-4293-8a29-cca58c0f802c/edit?viewport_loc=-612%2C128%2C2310%2C1083%2C0_0&invitationId=inv_17349e5a-9966-4c28-b7d8-b889d5a7f365) NOTE: you need account to view it on the site, so that is why this image is here
